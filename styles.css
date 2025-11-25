@@ -163,18 +163,15 @@ table {
 	font-size: 1.1em;
 	text-align: center;
 }
-
+th, td {
+	border: 1px solid #888;
+	padding: 5px;
+	text-align: left;
+}
 th {
 	background-color: rgb(173, 216, 230);
 	color: #00008B;
-	padding: 12px;
-	border: 2px solid white;
-}
-
-td {
-	background-color: rgb(173, 216, 230);
-	padding: 12px;
-	border: 2px solid white;
+	text-align: center;
 }
 
 img {
