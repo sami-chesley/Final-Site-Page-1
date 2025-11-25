@@ -5,8 +5,6 @@
    Author:  Sami Chesley 
    Date:     11/14/25
    
-  
-
 */
 
 * {
@@ -114,6 +112,16 @@ h3 {
     padding-top: 0.5em;
 }
 
+right header {
+	text-align: center;
+	font-size: 1.6em;
+	margin-bottom: 15px;
+	padding: 10px;
+	background-color: #00008B;
+	color: white;
+	border-radius: 10px;
+}
+
 footer {
     width: 910px;
     margin: 0;
@@ -146,4 +154,30 @@ footer a:visited {
 
 footer a:hover {
     text-decoration: underline;
+}
+
+table {
+	width: 90%;
+	margin: 20px auto;
+	border-collapse: collapse;
+	font-size: 1.1em;
+	text-align: center;
+}
+
+th {
+	background-color: rgb(173, 216, 230);
+	color: #00008B;
+	padding: 12px;
+	border: 2px solid white;
+}
+
+td {
+	background-color: rgb(173, 216, 230);
+	padding: 12px;
+	border: 2px solid white;
+}
+
+img {
+	width: 180;
+	height: auto;
 }
